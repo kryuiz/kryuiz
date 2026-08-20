@@ -14,25 +14,25 @@ I build backend applications, APIs and automation tools with Python.
 
 ## 🛠 Tech Stack
 
-**Languages**
+### Languages
 - Python
 
-**Backend**
+### Backend
 - FastAPI
 - REST API
 - Pydantic
 - aiogram
 
-**Databases**
+### Databases
 - PostgreSQL
 - SQL
 
-**Tools**
+### Tools
 - Git
 - Linux
 - Docker
 
-**Currently learning**
+### Currently learning
 - pytest
 - Docker Compose
 - CI/CD
@@ -40,7 +40,8 @@ I build backend applications, APIs and automation tools with Python.
 
 ## 🚀 Projects
 
-### feedback-api
+### [feedback-api](https://github.com/kryuiz/feedback-api)
+
 FastAPI backend service for collecting and managing feedback.
 
 Features:
@@ -54,7 +55,8 @@ Tech:
 - Pydantic
 
 
-### feedback-bot
+### [feedback-bot](https://github.com/kryuiz/feedback-bot)
+
 Telegram bot built with aiogram.
 
 Features:
@@ -63,7 +65,8 @@ Features:
 - Basic moderation
 
 
-### xor-nn
+### [xor-nn](https://github.com/kryuiz/xor-nn)
+
 Simple neural network implementation for solving XOR problem.
 
 Built to understand:
@@ -73,7 +76,7 @@ Built to understand:
 
 ## 📚 About me
 
-I'm a beginner Python developer interested in backend development, AI and cybersecurity.
+I'm a Python developer interested in backend development, AI and cybersecurity.
 
 Currently improving my skills in:
 - backend architecture
